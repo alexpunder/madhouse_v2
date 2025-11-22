@@ -1,0 +1,10 @@
+Django==5.1.2
+python-dotenv==1.0.1
+django-phonenumber-field[phonenumbers]==8.0.0
+Pillow==11.0.0
+django-recaptcha==4.0.0
+gunicorn==23.0.0
+django-unfold==0.40.0
+python-telegram-bot==13.7
+urllib3==1.26.15
+django-prose-editor==0.10.3
